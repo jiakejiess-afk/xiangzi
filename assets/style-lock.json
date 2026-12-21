@@ -1,0 +1,17 @@
+{
+  "direction": "",
+  "background_hex": "",
+  "text_hex": "",
+  "accent_hex": "",
+  "secondary_hex": "",
+  "temperature": "",
+  "font": "",
+  "light": "",
+  "shadow": "",
+  "icon_style": "",
+  "layout": "",
+  "product_scale": "",
+  "forbidden_drift": [],
+  "verbatim_prompt_lock": "",
+  "main_image_override": "#FFFFFF background, true sold set only, no overlay text or props"
+}

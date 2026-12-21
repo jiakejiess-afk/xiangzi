@@ -1,0 +1,13 @@
+interface:
+  display_name: Amazon Ecommerce Image Pro
+  short_description: 亚马逊德国站21张套图策划与生产｜产品锁定、审核和交付
+  default_prompt: 使用 $amazon-ecommerce-image-pro，根据实拍与竞品链接生成德国站21张独立套图，审核后打包。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
